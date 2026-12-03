@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:08:34+00:00",
+ "generated_at": "2026-12-03T12:46:19+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 455.44,
-  "as_of": "2026-11-30",
+  "nav": 460.75,
+  "as_of": "2026-12-02",
   "history": [
    {
     "date": "2026-07-06",
@@ -433,28 +433,32 @@
    {
     "date": "2026-11-30",
     "nav": 455.44
+   },
+   {
+    "date": "2026-12-02",
+    "nav": 460.75
    }
   ],
   "performance": {
-   "ytd": 15.95,
-   "1w": 2.01,
-   "1m": -0.59,
-   "3m": 1.42,
-   "6m": 4.27,
-   "1y": 15.5,
-   "3y": 17.52,
-   "5y": 11.02
+   "ytd": 17.31,
+   "1w": 4.26,
+   "1m": 1.25,
+   "3m": 2.88,
+   "6m": 4.93,
+   "1y": 17.18,
+   "3y": 17.48,
+   "5y": 11.33
   },
-  "previous_nav": 450.34,
-  "change": 5.1,
-  "change_pct": 1.13
+  "previous_nav": 455.44,
+  "change": 5.31,
+  "change_pct": 1.17
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3616.73999,
-  "eur_usd": 0.919351,
-  "eur_per_gram": 106.9,
-  "as_of": "2026-12-02",
+  "usd_per_oz": 3759.129883,
+  "eur_usd": 0.921906,
+  "eur_per_gram": 111.42,
+  "as_of": "2026-12-03",
   "history": [
    {
     "date": "2026-08-17",
@@ -763,6 +767,10 @@
    {
     "date": "2026-12-02",
     "eur_per_gram": 106.9
+   },
+   {
+    "date": "2026-12-03",
+    "eur_per_gram": 111.42
    }
   ]
  },
@@ -823,7 +831,7 @@
     "url": "https://rawg.io/games/they-come-in-fives"
    }
   ],
-  "from": "2026-12-02",
-  "to": "2027-01-01"
+  "from": "2026-12-03",
+  "to": "2027-01-02"
  }
 }
