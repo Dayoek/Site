@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:46:19+00:00",
+ "generated_at": "2026-12-04T19:18:30+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 460.75,
-  "as_of": "2026-12-02",
+  "nav": 462.91,
+  "as_of": "2026-12-03",
   "history": [
    {
     "date": "2026-07-06",
@@ -437,28 +437,32 @@
    {
     "date": "2026-12-02",
     "nav": 460.75
+   },
+   {
+    "date": "2026-12-03",
+    "nav": 462.91
    }
   ],
   "performance": {
-   "ytd": 17.31,
-   "1w": 4.26,
-   "1m": 1.25,
-   "3m": 2.88,
-   "6m": 4.93,
-   "1y": 17.18,
-   "3y": 17.48,
-   "5y": 11.33
+   "ytd": 17.86,
+   "1w": 4.62,
+   "1m": 1.58,
+   "3m": 2.4,
+   "6m": 5.82,
+   "1y": 17.84,
+   "3y": 17.66,
+   "5y": 11.54
   },
-  "previous_nav": 455.44,
-  "change": 5.31,
-  "change_pct": 1.17
+  "previous_nav": 460.75,
+  "change": 2.16,
+  "change_pct": 0.47
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3759.129883,
-  "eur_usd": 0.921906,
-  "eur_per_gram": 111.42,
-  "as_of": "2026-12-03",
+  "usd_per_oz": 3782.949951,
+  "eur_usd": 0.924132,
+  "eur_per_gram": 112.4,
+  "as_of": "2026-12-04",
   "history": [
    {
     "date": "2026-08-17",
@@ -771,30 +775,28 @@
    {
     "date": "2026-12-03",
     "eur_per_gram": 111.42
+   },
+   {
+    "date": "2026-12-04",
+    "eur_per_gram": 112.4
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Firestone – Idle Clicker Online RPG",
-    "start": "2026-11-26",
-    "end": "2026-12-03",
-    "url": "https://store.epicgames.com/nl/p/firestone-online-idle-rpg-bfd04b"
-   },
-   {
-    "title": "Bread and Fred",
-    "start": "2026-11-26",
-    "end": "2026-12-03",
-    "url": "https://store.epicgames.com/nl/p/bread-and-fred-1db362"
-   }
-  ],
-  "upcoming": [
-   {
     "title": "Strange Antiquities",
     "start": "2026-12-03",
     "end": "2026-12-10",
     "url": "https://store.epicgames.com/nl/p/strange-antiquities-e37660"
+   }
+  ],
+  "upcoming": [
+   {
+    "title": "Mystery Game 1 - Holiday Sale 2026",
+    "start": "2026-12-10",
+    "end": "2026-12-17",
+    "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
  },
@@ -811,16 +813,6 @@
     "url": "https://rawg.io/games/path-of-exile-2"
    },
    {
-    "name": "Rayman Legends Retold",
-    "released": "2026-12-03",
-    "url": "https://rawg.io/games/rayman-legends-retold"
-   },
-   {
-    "name": "Cronos: Lazarus",
-    "released": "2026-12-03",
-    "url": "https://rawg.io/games/cronos-lazarus"
-   },
-   {
     "name": "Guns of Eschaton",
     "released": "2026-12-08",
     "url": "https://rawg.io/games/guns-of-eschaton"
@@ -829,9 +821,19 @@
     "name": "They Come in Fives",
     "released": "2026-12-16",
     "url": "https://rawg.io/games/they-come-in-fives"
+   },
+   {
+    "name": "Always With You: Meow & Mystery",
+    "released": "2026-12-07",
+    "url": "https://rawg.io/games/always-with-you-meow-mystery"
+   },
+   {
+    "name": "HavenCraft",
+    "released": "2026-12-08",
+    "url": "https://rawg.io/games/havencraft"
    }
   ],
-  "from": "2026-12-03",
-  "to": "2027-01-02"
+  "from": "2026-12-04",
+  "to": "2027-01-03"
  }
 }
