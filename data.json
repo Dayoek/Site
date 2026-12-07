@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:18:30+00:00",
+ "generated_at": "2026-12-07T23:55:26+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 462.91,
-  "as_of": "2026-12-03",
+  "nav": 456.96,
+  "as_of": "2026-12-04",
   "history": [
    {
     "date": "2026-07-06",
@@ -441,28 +441,32 @@
    {
     "date": "2026-12-03",
     "nav": 462.91
+   },
+   {
+    "date": "2026-12-04",
+    "nav": 456.96
    }
   ],
   "performance": {
-   "ytd": 17.86,
-   "1w": 4.62,
-   "1m": 1.58,
-   "3m": 2.4,
-   "6m": 5.82,
-   "1y": 17.84,
-   "3y": 17.66,
-   "5y": 11.54
+   "ytd": 16.34,
+   "1w": 1.47,
+   "1m": -0.84,
+   "3m": 1.33,
+   "6m": 4.23,
+   "1y": 16.02,
+   "3y": 17.27,
+   "5y": 11.25
   },
-  "previous_nav": 460.75,
-  "change": 2.16,
-  "change_pct": 0.47
+  "previous_nav": 462.91,
+  "change": -5.95,
+  "change_pct": -1.29
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3782.949951,
-  "eur_usd": 0.924132,
-  "eur_per_gram": 112.4,
-  "as_of": "2026-12-04",
+  "usd_per_oz": 3776.97998,
+  "eur_usd": 0.924166,
+  "eur_per_gram": 112.22,
+  "as_of": "2026-12-07",
   "history": [
    {
     "date": "2026-08-17",
@@ -779,6 +783,10 @@
    {
     "date": "2026-12-04",
     "eur_per_gram": 112.4
+   },
+   {
+    "date": "2026-12-07",
+    "eur_per_gram": 112.22
    }
   ]
  },
@@ -828,12 +836,12 @@
     "url": "https://rawg.io/games/always-with-you-meow-mystery"
    },
    {
-    "name": "HavenCraft",
+    "name": "Rig'n'Roll: GOLD",
     "released": "2026-12-08",
-    "url": "https://rawg.io/games/havencraft"
+    "url": "https://rawg.io/games/rignroll-gold"
    }
   ],
-  "from": "2026-12-04",
-  "to": "2027-01-03"
+  "from": "2026-12-07",
+  "to": "2027-01-06"
  }
 }
