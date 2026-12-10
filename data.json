@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:59:23+00:00",
+ "generated_at": "2026-12-10T01:00:52+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 452.18,
-  "as_of": "2026-12-07",
+  "nav": 453.39,
+  "as_of": "2026-12-08",
   "history": [
    {
     "date": "2026-07-06",
@@ -449,28 +449,32 @@
    {
     "date": "2026-12-07",
     "nav": 452.18
+   },
+   {
+    "date": "2026-12-08",
+    "nav": 453.39
    }
   ],
   "performance": {
-   "ytd": 15.12,
-   "1w": -0.72,
-   "1m": 1.08,
-   "3m": 0.24,
-   "6m": 4.86,
-   "1y": 14.54,
-   "3y": 16.6,
-   "5y": 10.25
+   "ytd": 15.43,
+   "1w": -1.24,
+   "1m": 1.35,
+   "3m": 1.09,
+   "6m": 4.98,
+   "1y": 14.97,
+   "3y": 16.52,
+   "5y": 10.4
   },
-  "previous_nav": 456.96,
-  "change": -4.78,
-  "change_pct": -1.05
+  "previous_nav": 452.18,
+  "change": 1.21,
+  "change_pct": 0.27
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3756.570068,
-  "eur_usd": 0.920296,
-  "eur_per_gram": 111.15,
-  "as_of": "2026-12-08",
+  "usd_per_oz": 3818.909912,
+  "eur_usd": 0.919055,
+  "eur_per_gram": 112.84,
+  "as_of": "2026-12-10",
   "history": [
    {
     "date": "2026-08-17",
@@ -795,6 +799,10 @@
    {
     "date": "2026-12-08",
     "eur_per_gram": 111.15
+   },
+   {
+    "date": "2026-12-10",
+    "eur_per_gram": 112.84
    }
   ]
  },
@@ -829,27 +837,22 @@
     "url": "https://rawg.io/games/path-of-exile-2"
    },
    {
-    "name": "Guns of Eschaton",
-    "released": "2026-12-08",
-    "url": "https://rawg.io/games/guns-of-eschaton"
-   },
-   {
     "name": "They Come in Fives",
     "released": "2026-12-16",
     "url": "https://rawg.io/games/they-come-in-fives"
    },
    {
-    "name": "Rig'n'Roll: GOLD",
-    "released": "2026-12-08",
-    "url": "https://rawg.io/games/rignroll-gold"
-   },
-   {
     "name": "Sanitarium Enhanced",
     "released": "2026-12-14",
     "url": "https://rawg.io/games/sanitarium-enhanced"
+   },
+   {
+    "name": "Taboo University Book Two",
+    "released": "2026-12-10",
+    "url": "https://rawg.io/games/taboo-university-book-two"
    }
   ],
-  "from": "2026-12-08",
-  "to": "2027-01-07"
+  "from": "2026-12-10",
+  "to": "2027-01-09"
  }
 }
