@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:00:52+00:00",
+ "generated_at": "2026-12-11T03:41:24+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 453.39,
-  "as_of": "2026-12-08",
+  "nav": 453.21,
+  "as_of": "2026-12-09",
   "history": [
    {
     "date": "2026-07-06",
@@ -453,28 +453,32 @@
    {
     "date": "2026-12-08",
     "nav": 453.39
+   },
+   {
+    "date": "2026-12-09",
+    "nav": 453.21
    }
   ],
   "performance": {
-   "ytd": 15.43,
-   "1w": -1.24,
-   "1m": 1.35,
-   "3m": 1.09,
-   "6m": 4.98,
-   "1y": 14.97,
-   "3y": 16.52,
-   "5y": 10.4
+   "ytd": 15.39,
+   "1w": -1.63,
+   "1m": -0.47,
+   "3m": 1.76,
+   "6m": 5.28,
+   "1y": 15.09,
+   "3y": 16.5,
+   "5y": 10.47
   },
-  "previous_nav": 452.18,
-  "change": 1.21,
-  "change_pct": 0.27
+  "previous_nav": 453.39,
+  "change": -0.18,
+  "change_pct": -0.04
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3818.909912,
-  "eur_usd": 0.919055,
-  "eur_per_gram": 112.84,
-  "as_of": "2026-12-10",
+  "usd_per_oz": 3651.820068,
+  "eur_usd": 0.925379,
+  "eur_per_gram": 108.65,
+  "as_of": "2026-12-11",
   "history": [
    {
     "date": "2026-08-17",
@@ -803,23 +807,27 @@
    {
     "date": "2026-12-10",
     "eur_per_gram": 112.84
+   },
+   {
+    "date": "2026-12-11",
+    "eur_per_gram": 108.65
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Strange Antiquities",
-    "start": "2026-12-03",
-    "end": "2026-12-10",
-    "url": "https://store.epicgames.com/nl/p/strange-antiquities-e37660"
+    "title": "Skull and Bones Deluxe Edition",
+    "start": "2026-12-10",
+    "end": "2026-12-17",
+    "url": "https://store.epicgames.com/nl/free-games"
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 1 - Holiday Sale 2026",
-    "start": "2026-12-10",
-    "end": "2026-12-17",
+    "title": "Mystery Game 2 - Holiday Sale 2026",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
@@ -845,14 +853,9 @@
     "name": "Sanitarium Enhanced",
     "released": "2026-12-14",
     "url": "https://rawg.io/games/sanitarium-enhanced"
-   },
-   {
-    "name": "Taboo University Book Two",
-    "released": "2026-12-10",
-    "url": "https://rawg.io/games/taboo-university-book-two"
    }
   ],
-  "from": "2026-12-10",
-  "to": "2027-01-09"
+  "from": "2026-12-11",
+  "to": "2027-01-10"
  }
 }
