@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:48:52+00:00",
+ "generated_at": "2026-12-16T19:59:16+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 442.44,
-  "as_of": "2026-12-14",
+  "nav": 436.92,
+  "as_of": "2026-12-15",
   "history": [
    {
     "date": "2026-07-06",
@@ -469,27 +469,31 @@
    {
     "date": "2026-12-14",
     "nav": 442.44
+   },
+   {
+    "date": "2026-12-15",
+    "nav": 436.92
    }
   ],
   "performance": {
-   "ytd": 12.64,
-   "1w": -2.15,
-   "1m": -4.44,
-   "3m": -1.05,
-   "6m": 2.03,
-   "1y": 13.21,
-   "3y": 15.35,
-   "5y": 10.15
+   "ytd": 11.24,
+   "1w": -3.63,
+   "1m": -5.63,
+   "3m": -1.78,
+   "6m": -0.57,
+   "1y": 11.99,
+   "3y": 14.63,
+   "5y": 9.57
   },
-  "previous_nav": 444.8,
-  "change": -2.36,
-  "change_pct": -0.53
+  "previous_nav": 442.44,
+  "change": -5.52,
+  "change_pct": -1.25
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3686.01001,
+  "usd_per_oz": 3642.75,
   "eur_usd": 0.929738,
-  "eur_per_gram": 110.18,
+  "eur_per_gram": 108.89,
   "as_of": "2026-12-16",
   "history": [
    {
@@ -834,7 +838,7 @@
    },
    {
     "date": "2026-12-16",
-    "eur_per_gram": 110.18
+    "eur_per_gram": 108.89
    }
   ]
  },
