@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:50:38+00:00",
+ "generated_at": "2026-12-16T04:48:52+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 444.8,
-  "as_of": "2026-12-11",
+  "nav": 442.44,
+  "as_of": "2026-12-14",
   "history": [
    {
     "date": "2026-07-06",
@@ -465,28 +465,32 @@
    {
     "date": "2026-12-11",
     "nav": 444.8
+   },
+   {
+    "date": "2026-12-14",
+    "nav": 442.44
    }
   ],
   "performance": {
-   "ytd": 13.25,
-   "1w": -2.66,
-   "1m": -3.98,
-   "3m": -0.4,
-   "6m": 2.94,
-   "1y": 13.06,
-   "3y": 15.58,
-   "5y": 9.98
+   "ytd": 12.64,
+   "1w": -2.15,
+   "1m": -4.44,
+   "3m": -1.05,
+   "6m": 2.03,
+   "1y": 13.21,
+   "3y": 15.35,
+   "5y": 10.15
   },
-  "previous_nav": 445.49,
-  "change": -0.69,
-  "change_pct": -0.15
+  "previous_nav": 444.8,
+  "change": -2.36,
+  "change_pct": -0.53
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3711.110107,
-  "eur_usd": 0.929898,
-  "eur_per_gram": 110.95,
-  "as_of": "2026-12-15",
+  "usd_per_oz": 3686.01001,
+  "eur_usd": 0.929738,
+  "eur_per_gram": 110.18,
+  "as_of": "2026-12-16",
   "history": [
    {
     "date": "2026-08-17",
@@ -827,6 +831,10 @@
    {
     "date": "2026-12-15",
     "eur_per_gram": 110.95
+   },
+   {
+    "date": "2026-12-16",
+    "eur_per_gram": 110.18
    }
   ]
  },
@@ -856,12 +864,22 @@
     "url": "https://rawg.io/games/prince-of-persia-the-sands-of-time-remake"
    },
    {
+    "name": "ananta",
+    "released": "2027-01-15",
+    "url": "https://rawg.io/games/ananta"
+   },
+   {
+    "name": "Stranger Than Heaven",
+    "released": "2027-01-15",
+    "url": "https://rawg.io/games/stranger-than-heaven"
+   },
+   {
     "name": "They Come in Fives",
     "released": "2026-12-16",
     "url": "https://rawg.io/games/they-come-in-fives"
    }
   ],
-  "from": "2026-12-15",
-  "to": "2027-01-14"
+  "from": "2026-12-16",
+  "to": "2027-01-15"
  }
 }
