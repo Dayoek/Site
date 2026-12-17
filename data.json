@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:59:16+00:00",
+ "generated_at": "2026-12-17T16:45:38+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 436.92,
-  "as_of": "2026-12-15",
+  "nav": 441.79,
+  "as_of": "2026-12-16",
   "history": [
    {
     "date": "2026-07-06",
@@ -473,28 +473,32 @@
    {
     "date": "2026-12-15",
     "nav": 436.92
+   },
+   {
+    "date": "2026-12-16",
+    "nav": 441.79
    }
   ],
   "performance": {
-   "ytd": 11.24,
-   "1w": -3.63,
-   "1m": -5.63,
-   "3m": -1.78,
-   "6m": -0.57,
-   "1y": 11.99,
-   "3y": 14.63,
-   "5y": 9.57
+   "ytd": 12.48,
+   "1w": -2.52,
+   "1m": -3.2,
+   "3m": -0.51,
+   "6m": 0.98,
+   "1y": 13.72,
+   "3y": 15.05,
+   "5y": 9.98
   },
-  "previous_nav": 442.44,
-  "change": -5.52,
-  "change_pct": -1.25
+  "previous_nav": 436.92,
+  "change": 4.87,
+  "change_pct": 1.11
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3642.75,
-  "eur_usd": 0.929738,
-  "eur_per_gram": 108.89,
-  "as_of": "2026-12-16",
+  "usd_per_oz": 3678.969971,
+  "eur_usd": 0.935267,
+  "eur_per_gram": 110.62,
+  "as_of": "2026-12-17",
   "history": [
    {
     "date": "2026-08-17",
@@ -839,23 +843,27 @@
    {
     "date": "2026-12-16",
     "eur_per_gram": 108.89
+   },
+   {
+    "date": "2026-12-17",
+    "eur_per_gram": 110.62
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Skull and Bones Deluxe Edition",
-    "start": "2026-12-10",
-    "end": "2026-12-17",
+    "title": "My Time at Sandrock",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 2 - Holiday Sale 2026",
-    "start": "2026-12-17",
-    "end": "2026-12-18",
+    "title": "Mystery Game 3 - Holiday Sale 2026",
+    "start": "2026-12-18",
+    "end": "2026-12-19",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
@@ -876,14 +884,9 @@
     "name": "Stranger Than Heaven",
     "released": "2027-01-15",
     "url": "https://rawg.io/games/stranger-than-heaven"
-   },
-   {
-    "name": "They Come in Fives",
-    "released": "2026-12-16",
-    "url": "https://rawg.io/games/they-come-in-fives"
    }
   ],
-  "from": "2026-12-16",
-  "to": "2027-01-15"
+  "from": "2026-12-17",
+  "to": "2027-01-16"
  }
 }
