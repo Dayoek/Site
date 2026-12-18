@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:45:38+00:00",
+ "generated_at": "2026-12-18T16:24:40+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 441.79,
-  "as_of": "2026-12-16",
+  "nav": 453.08,
+  "as_of": "2026-12-17",
   "history": [
    {
     "date": "2026-07-06",
@@ -477,28 +477,32 @@
    {
     "date": "2026-12-16",
     "nav": 441.79
+   },
+   {
+    "date": "2026-12-17",
+    "nav": 453.08
    }
   ],
   "performance": {
-   "ytd": 12.48,
-   "1w": -2.52,
-   "1m": -3.2,
-   "3m": -0.51,
-   "6m": 0.98,
-   "1y": 13.72,
-   "3y": 15.05,
-   "5y": 9.98
+   "ytd": 15.35,
+   "1w": 1.71,
+   "1m": 0.45,
+   "3m": 0.62,
+   "6m": 4.22,
+   "1y": 17.56,
+   "3y": 16.02,
+   "5y": 10.66
   },
-  "previous_nav": 436.92,
-  "change": 4.87,
-  "change_pct": 1.11
+  "previous_nav": 441.79,
+  "change": 11.29,
+  "change_pct": 2.56
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3678.969971,
-  "eur_usd": 0.935267,
-  "eur_per_gram": 110.62,
-  "as_of": "2026-12-17",
+  "usd_per_oz": 3640.73999,
+  "eur_usd": 0.93337,
+  "eur_per_gram": 109.25,
+  "as_of": "2026-12-18",
   "history": [
    {
     "date": "2026-08-17",
@@ -847,23 +851,27 @@
    {
     "date": "2026-12-17",
     "eur_per_gram": 110.62
+   },
+   {
+    "date": "2026-12-18",
+    "eur_per_gram": 109.25
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "My Time at Sandrock",
-    "start": "2026-12-17",
-    "end": "2026-12-18",
+    "title": "PlateUp!",
+    "start": "2026-12-18",
+    "end": "2026-12-19",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 3 - Holiday Sale 2026",
-    "start": "2026-12-18",
-    "end": "2026-12-19",
+    "title": "Mystery Game 4 - Holiday Sale 2026",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
@@ -886,7 +894,7 @@
     "url": "https://rawg.io/games/stranger-than-heaven"
    }
   ],
-  "from": "2026-12-17",
-  "to": "2027-01-16"
+  "from": "2026-12-18",
+  "to": "2027-01-17"
  }
 }
