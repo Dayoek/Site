@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:53:24+00:00",
+ "generated_at": "2026-12-22T17:37:30+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 459.96,
-  "as_of": "2026-12-18",
+  "nav": 462.16,
+  "as_of": "2026-12-21",
   "history": [
    {
     "date": "2026-07-06",
@@ -485,28 +485,32 @@
    {
     "date": "2026-12-18",
     "nav": 459.96
+   },
+   {
+    "date": "2026-12-21",
+    "nav": 462.16
    }
   ],
   "performance": {
-   "ytd": 17.11,
-   "1w": 3.41,
-   "1m": 2.13,
-   "3m": 2.11,
-   "6m": 4.23,
-   "1y": 18.24,
-   "3y": 16.54,
-   "5y": 11.0
+   "ytd": 17.67,
+   "1w": 4.46,
+   "1m": 8.12,
+   "3m": 1.37,
+   "6m": 4.72,
+   "1y": 17.79,
+   "3y": 16.82,
+   "5y": 10.99
   },
-  "previous_nav": 453.08,
-  "change": 6.88,
-  "change_pct": 1.52
+  "previous_nav": 459.96,
+  "change": 2.2,
+  "change_pct": 0.48
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3619.340088,
-  "eur_usd": 0.936057,
-  "eur_per_gram": 108.92,
-  "as_of": "2026-12-21",
+  "usd_per_oz": 3587.699951,
+  "eur_usd": 0.934632,
+  "eur_per_gram": 107.81,
+  "as_of": "2026-12-22",
   "history": [
    {
     "date": "2026-08-17",
@@ -863,23 +867,27 @@
    {
     "date": "2026-12-21",
     "eur_per_gram": 108.92
+   },
+   {
+    "date": "2026-12-22",
+    "eur_per_gram": 107.81
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Demonic Mahjong",
-    "start": "2026-12-21",
-    "end": "2026-12-22",
+    "title": "Dungeon Clawler",
+    "start": "2026-12-22",
+    "end": "2026-12-23",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 7 - Holiday Sale 2026",
-    "start": "2026-12-22",
-    "end": "2026-12-23",
+    "title": "Mystery Game 8 - Holiday Sale 2026",
+    "start": "2026-12-23",
+    "end": "2026-12-24",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
@@ -912,12 +920,12 @@
     "url": "https://rawg.io/games/usual-june"
    },
    {
-    "name": "Lelu",
-    "released": "2027-01-20",
-    "url": "https://rawg.io/games/lelu"
+    "name": "Forza Horizon 6: Racers Paradise",
+    "released": "2027-01-21",
+    "url": "https://rawg.io/games/forza-horizon-6-racers-paradise"
    }
   ],
-  "from": "2026-12-21",
-  "to": "2027-01-20"
+  "from": "2026-12-22",
+  "to": "2027-01-21"
  }
 }
