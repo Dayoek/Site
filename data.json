@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:37:30+00:00",
+ "generated_at": "2026-12-23T17:28:41+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 462.16,
-  "as_of": "2026-12-21",
+  "nav": 461.46,
+  "as_of": "2026-12-22",
   "history": [
    {
     "date": "2026-07-06",
@@ -489,33 +489,33 @@
    {
     "date": "2026-12-21",
     "nav": 462.16
+   },
+   {
+    "date": "2026-12-22",
+    "nav": 461.46
    }
   ],
   "performance": {
-   "ytd": 17.67,
-   "1w": 4.46,
-   "1m": 8.12,
-   "3m": 1.37,
-   "6m": 4.72,
-   "1y": 17.79,
-   "3y": 16.82,
-   "5y": 10.99
+   "ytd": 17.49,
+   "1w": 5.62,
+   "1m": 7.95,
+   "3m": 0.94,
+   "6m": 4.47,
+   "1y": 17.38,
+   "3y": 16.75,
+   "5y": 10.86
   },
-  "previous_nav": 459.96,
-  "change": 2.2,
-  "change_pct": 0.48
+  "previous_nav": 462.16,
+  "change": -0.7,
+  "change_pct": -0.15
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3587.699951,
-  "eur_usd": 0.934632,
-  "eur_per_gram": 107.81,
-  "as_of": "2026-12-22",
+  "usd_per_oz": 3603.600098,
+  "eur_usd": 0.934368,
+  "eur_per_gram": 108.25,
+  "as_of": "2026-12-23",
   "history": [
-   {
-    "date": "2026-08-17",
-    "eur_per_gram": 121.05
-   },
    {
     "date": "2026-08-18",
     "eur_per_gram": 121.47
@@ -871,23 +871,27 @@
    {
     "date": "2026-12-22",
     "eur_per_gram": 107.81
+   },
+   {
+    "date": "2026-12-23",
+    "eur_per_gram": 108.25
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Dungeon Clawler",
-    "start": "2026-12-22",
-    "end": "2026-12-23",
+    "title": "Fortune Seller",
+    "start": "2026-12-23",
+    "end": "2026-12-24",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 8 - Holiday Sale 2026",
-    "start": "2026-12-23",
-    "end": "2026-12-24",
+    "title": "Mystery Game 9 - Holiday Sale 2026",
+    "start": "2026-12-24",
+    "end": "2026-12-25",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
@@ -925,7 +929,7 @@
     "url": "https://rawg.io/games/forza-horizon-6-racers-paradise"
    }
   ],
-  "from": "2026-12-22",
-  "to": "2027-01-21"
+  "from": "2026-12-23",
+  "to": "2027-01-22"
  }
 }
