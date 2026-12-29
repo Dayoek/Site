@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:57:45+00:00",
+ "generated_at": "2026-12-29T18:11:52+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 467.96,
-  "as_of": "2026-12-24",
+  "nav": 468.49,
+  "as_of": "2026-12-28",
   "history": [
    {
     "date": "2026-07-06",
@@ -501,33 +501,33 @@
    {
     "date": "2026-12-24",
     "nav": 467.96
+   },
+   {
+    "date": "2026-12-28",
+    "nav": 468.49
    }
   ],
   "performance": {
-   "ytd": 19.14,
-   "1w": 3.28,
-   "1m": 5.71,
-   "3m": 2.76,
-   "6m": 6.7,
-   "1y": 18.34,
-   "3y": 17.3,
-   "5y": 11.02
+   "ytd": 19.28,
+   "1w": 1.37,
+   "1m": 4.03,
+   "3m": 2.86,
+   "6m": 7.32,
+   "1y": 18.49,
+   "3y": 17.34,
+   "5y": 10.75
   },
-  "previous_nav": 466.22,
-  "change": 1.74,
-  "change_pct": 0.37
+  "previous_nav": 467.96,
+  "change": 0.53,
+  "change_pct": 0.11
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3593.209961,
-  "eur_usd": 0.934731,
-  "eur_per_gram": 107.98,
-  "as_of": "2026-12-28",
+  "usd_per_oz": 3549.97998,
+  "eur_usd": 0.936437,
+  "eur_per_gram": 106.88,
+  "as_of": "2026-12-29",
   "history": [
-   {
-    "date": "2026-08-21",
-    "eur_per_gram": 123.47
-   },
    {
     "date": "2026-08-24",
     "eur_per_gram": 125.88
@@ -883,23 +883,27 @@
    {
     "date": "2026-12-28",
     "eur_per_gram": 107.98
+   },
+   {
+    "date": "2026-12-29",
+    "eur_per_gram": 106.88
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Alien: Isolation",
-    "start": "2026-12-28",
-    "end": "2026-12-29",
+    "title": "The Survivalists",
+    "start": "2026-12-29",
+    "end": "2026-12-30",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 14 - Holiday Sale 2026",
-    "start": "2026-12-29",
-    "end": "2026-12-30",
+    "title": "Mystery Game 15 - Holiday Sale 2026",
+    "start": "2026-12-30",
+    "end": "2026-12-31",
     "url": "https://store.epicgames.com/nl/free-games"
    }
   ]
@@ -922,22 +926,22 @@
     "url": "https://rawg.io/games/ananta"
    },
    {
+    "name": "Until Dawn 2",
+    "released": "2027-01-28",
+    "url": "https://rawg.io/games/until-dawn-2-2"
+   },
+   {
     "name": "Stranger Than Heaven",
     "released": "2027-01-15",
     "url": "https://rawg.io/games/stranger-than-heaven"
    },
    {
-    "name": "Usual June",
-    "released": "2027-01-19",
-    "url": "https://rawg.io/games/usual-june"
-   },
-   {
-    "name": "Forza Horizon 6: Racers Paradise",
-    "released": "2027-01-21",
-    "url": "https://rawg.io/games/forza-horizon-6-racers-paradise"
+    "name": "Metroid Ravenous",
+    "released": "2027-01-28",
+    "url": "https://rawg.io/games/metroid-ravenous"
    }
   ],
-  "from": "2026-12-28",
-  "to": "2027-01-27"
+  "from": "2026-12-29",
+  "to": "2027-01-28"
  }
 }
