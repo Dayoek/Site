@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:09:25+00:00",
+ "generated_at": "2026-12-31T17:59:20+00:00",
  "fund": {
   "isin": "IE00BFPM9N11",
   "name": "Vanguard Global Stock Index Fund",
@@ -7,8 +7,8 @@
   "abn_code": "95522",
   "currency": "EUR",
   "stale": false,
-  "nav": 468.2,
-  "as_of": "2026-12-29",
+  "nav": 467.25,
+  "as_of": "2026-12-30",
   "history": [
    {
     "date": "2026-07-06",
@@ -509,33 +509,33 @@
    {
     "date": "2026-12-29",
     "nav": 468.2
+   },
+   {
+    "date": "2026-12-30",
+    "nav": 467.25
    }
   ],
   "performance": {
-   "ytd": 19.2,
-   "1w": 1.46,
-   "1m": 3.97,
-   "3m": 2.88,
-   "6m": 6.46,
-   "1y": 18.62,
-   "3y": 17.22,
-   "5y": 10.81
+   "ytd": 18.96,
+   "1w": 0.22,
+   "1m": 2.59,
+   "3m": 2.97,
+   "6m": 5.57,
+   "1y": 18.36,
+   "3y": 17.14,
+   "5y": 10.77
   },
-  "previous_nav": 468.49,
-  "change": -0.29,
-  "change_pct": -0.06
+  "previous_nav": 468.2,
+  "change": -0.95,
+  "change_pct": -0.2
  },
  "gold": {
   "stale": false,
-  "usd_per_oz": 3526.330078,
-  "eur_usd": 0.938888,
-  "eur_per_gram": 106.45,
-  "as_of": "2026-12-30",
+  "usd_per_oz": 3573.679932,
+  "eur_usd": 0.943107,
+  "eur_per_gram": 108.36,
+  "as_of": "2026-12-31",
   "history": [
-   {
-    "date": "2026-08-25",
-    "eur_per_gram": 128.05
-   },
    {
     "date": "2026-08-26",
     "eur_per_gram": 127.65
@@ -891,26 +891,23 @@
    {
     "date": "2026-12-30",
     "eur_per_gram": 106.45
+   },
+   {
+    "date": "2026-12-31",
+    "eur_per_gram": 108.36
    }
   ]
  },
  "freegames": {
   "current": [
    {
-    "title": "Another Crab's Treasure",
-    "start": "2026-12-30",
-    "end": "2026-12-31",
-    "url": "https://store.epicgames.com/nl/free-games"
-   }
-  ],
-  "upcoming": [
-   {
-    "title": "Mystery Game 16 - Holiday Sale 2026",
+    "title": "PAYDAY 3",
     "start": "2026-12-31",
     "end": "2027-01-07",
     "url": "https://store.epicgames.com/nl/free-games"
    }
-  ]
+  ],
+  "upcoming": []
  },
  "releases": {
   "games": [
@@ -945,7 +942,7 @@
     "url": "https://rawg.io/games/metroid-ravenous"
    }
   ],
-  "from": "2026-12-30",
-  "to": "2027-01-29"
+  "from": "2026-12-31",
+  "to": "2027-01-30"
  }
 }
